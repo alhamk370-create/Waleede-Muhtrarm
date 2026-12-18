@@ -1,22 +1,23 @@
-# Waalede Muhtram
+# Waleede-Muhtrarm
 
-A respectful, invitation-style digital condolence tribute for Abu Jaan.
+An invitation-style digital condolence tribute for Abu Jaan.
 
-The card opens like a gate, rotates through six centered photographs, shows one subtle Roman-script remembrance line at a time near the bottom, and includes the shared tribute song.
+The card opens with a gate animation, rotates through six family photographs, displays a single Roman-script remembrance line, and plays the tribute song on request.
 
-## Preview locally
+## Preview
 
-From this folder, run:
+Run a local web server from the repository root:
 
 ```bash
 python3 -m http.server 4173
 ```
 
-Open `http://localhost:4173`.
+Then open `http://localhost:4173`.
 
 ## Publish with GitHub Pages
 
-1. Create or use a public repository named `Waalede-Muhtram`.
-2. Push this folder to the repository's default branch.
-3. In repository settings, open **Pages**.
-4. Select **Deploy from a branch**, choose the default branch, and use `/ (root)`.
+In repository settings, open **Pages**, select **Deploy from a branch**, then choose `main` and `/ (root)`.
+=======
+# Waleede-Muhtrarm
+Tribute to Waalede Muhtram 
+>>>>>>> origin/main
