@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>In Loving Memory - Abu Jaan</title>
+  <meta name="description" content="A digital condolence invitation in loving memory of Abu Jaan">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="stage">
+    <section class="card" aria-label="Condolence tribute card">
+      <div class="gate" id="gate" aria-hidden="true">
+        <div class="gate-panel gate-left"></div>
+        <div class="gate-panel gate-right"></div>
+        <div class="gate-copy">
+          <p class="eyebrow">IN LOVING MEMORY</p>
+          <h1>Abu Jaan</h1>
+          <div class="flourish">◆</div>
+          <p class="gate-subtitle">A heart full of love and care</p>
+        </div>
+      </div>
+
+      <div class="photo-frame">
+        <img id="tributePhoto" class="tribute-photo" src="assets/photo-1.jpg" alt="A cherished photograph of Abu Jaan">
+        <div class="photo-shade"></div>
+      </div>
+
+      <header class="card-header">
+        <p>YAAD-E-KHAIR</p>
+        <h2>Abu Jaan</h2>
+      </header>
+
+      <div class="quote-wrap" aria-live="polite">
+        <p id="tributeQuote" class="tribute-quote"></p>
+      </div>
+
+      <div class="card-footer">
+        <span id="photoCount">01 / 06</span>
+        <button id="audioToggle" class="audio-button" type="button" aria-label="Play remembrance song">
+          <span class="audio-icon" aria-hidden="true">♪</span>
+          <span id="audioLabel">Play tribute</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <audio id="tributeAudio" preload="metadata" loop>
+    <source src="assets/tribute-song.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
